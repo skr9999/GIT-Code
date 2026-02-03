@@ -1,0 +1,30 @@
+"Git codes" typically refers to the various commands used to interact with the Git version control system. These commands allow developers to track changes, collaborate on projects, and manage different versions of code.
+
+GETTNG STARTED
+
+git config --global user.name "[name]": Sets the name that will be attached to your commits.
+git config --global user.email "[email]": Sets the email address for your commits.
+git init: Initializes a new local Git repository in the current directory.
+git clone <url>: Creates a local copy of an existing remote repository. 
+
+DAY TO DAY WORK
+
+git config --global user.name "[name]": Sets the name that will be attached to your commits.
+git config --global user.email "[email]": Sets the email address for your commits.
+git init: Initializes a new local Git repository in the current directory.
+git clone <url>: Creates a local copy of an existing remote repository. 
+
+
+BRANCHING AND MERGING
+
+git branch: Lists all local branches.
+git branch <branch-name>: Creates a new branch.
+git checkout <branch-name> or git switch <branch-name>: Switches to a specified branch.
+git checkout -b <branch-name>: Creates a new branch and switches to it in one command.
+git merge <branch-name>: Merges changes from the specified branch into your current branch. 
+
+SHARING AND UPDATING PROJECTS
+
+git pull: Updates your local repository with the newest commits from the remote, performing a fetch and a merge.
+git push: Pushes your local commits to the remote repository.
+git fetch: Downloads commits and files from a remote repository but does not merge them into your current branch. 
